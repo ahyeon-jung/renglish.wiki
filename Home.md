@@ -1,4 +1,4 @@
-## Reglish
+## 소개
 <div align="center">
   <img src="https://github.com/ahyeon-jung/renglish/blob/dev/apps/client/public/icon.png?raw=true" alt="logo" width="150" height="auto" />
 </div>
